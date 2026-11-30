@@ -16,7 +16,7 @@ with Miguel Faria-e-Castro, mentions: [Hutchins Roundup-- Brookings](https://www
 
 ## Working Papers
 [An Empirical Analysis of the Cost of Borrowing](http://www.samueljordanwood.com/papers/fjk_Economic_Letters_v3.pdf) <br/>
-Accepted at *Economic Letters*<br/>
+Accepted at *Economics Letters*<br/>
 We empirically study firm financing costs using a comprehensive dataset of corporate bonds and bank loans. 
 We construct a measure of financing costs, the Excess Debt Premium, which controls for observable debt characteristics. 
 Within the same firm and quarter, the estimated difference in spreads between bank loans and corporate bonds implies a bond premium of about 39 basis points at the mean loan spread.
